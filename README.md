@@ -2,7 +2,7 @@
 
 ### Usage
 
-`uv run agent.py "write a hello world python script and run it"``
+`uv run agent.py "write a hello world python script and run it"`
 
 ### Prerequisites
 
